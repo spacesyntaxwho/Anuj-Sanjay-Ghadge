@@ -29,6 +29,8 @@ I believe data should do something — not just sit in a notebook. My projects g
 - 🌱 Currently learning: **FastAPI**, **Docker**, **CI/CD pipelines with GitHub Actions**
 - 💡 Building tools that make learning more interactive — math labs, visual explainers
 - 📫 Open to: internships, open source collaborations, freelance data projects
+- leanrning about operating systems
+
 
 ---
 
