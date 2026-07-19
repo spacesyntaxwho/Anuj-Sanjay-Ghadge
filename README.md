@@ -20,18 +20,6 @@
 ## About me
 
 I'm a **Data Science and Computer Science student** based in Pimpri, Maharashtra 🇮🇳, passionate about building end-to-end machine learning systems and interactive data-driven applications.
-
-I believe data should do something — not just sit in a notebook. My projects go from raw CSV to deployed predictions, from statistical models to interactive React dashboards.
-
-- 🎓 Currently studying **Data Science** with active coursework in ML, regression, and statistical modelling
-- 🤖 Built an end-to-end **student performance prediction system** using Gradient Boosting (8,000+ records, 4-model comparison)
-- 🧪 Exploring **chemistry × data science** — synthetic polymers, materials informatics
-- 🌱 Currently learning: **FastAPI**, **Docker**, **CI/CD pipelines with GitHub Actions**
-- 💡 Building tools that make learning more interactive — math labs, visual explainers
-- 📫 Open to: internships, open source collaborations, freelance data projects
-- leanrning about operating systems
-
-
 ---
 
 ## Tech stack
@@ -66,33 +54,6 @@ I believe data should do something — not just sit in a notebook. My projects g
 
 </div>
 
----
-
-## Featured projects
-
-<div align="center">
-<a href="https://github.com/spacesyntaxwho/YOUR_ML_REPO_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=spacesyntaxwho&repo=YOUR_ML_REPO_NAME&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F77DD&icon_color=1D9E75" />
-</a>
-<a href="https://github.com/spacesyntaxwho/YOUR_REACT_REPO_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=spacesyntaxwho&repo=YOUR_REACT_REPO_NAME&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F77DD&icon_color=1D9E75" />
-</a>
-</div>
-
-### 🤖 Student performance predictor
-> End-to-end ML pipeline predicting academic outcomes from gaming habits across 8,000+ student records.
-
-- Compared **4 models**: Multiple Linear Regression, Ridge, Random Forest, Gradient Boosting
-- **Gradient Boosting** selected as best performer via cross-validated RMSE
-- Interactive **React + Recharts** dashboard for visual exploration
-- Full Python pipeline: preprocessing → feature engineering → training → evaluation
-
-`Python` `scikit-learn` `Pandas` `React` `Recharts` `Gradient Boosting`
-
-### 🧮 Interactive double integration lab
-> A configurable math learning tool with live visualization and quiz system for calculus concepts.
-
-`JavaScript` `React` `Math.js` `Educational tooling`
 
 ---
 
